@@ -1,0 +1,293 @@
+{% extends "layout/default.njk" %}
+
+{# Custom SEO tags, leave blank to apply the default values #}
+{% set title = "" %}
+{% set description = "" %}
+{% set keywords = "" %}
+
+{# Page settings and also body class #}
+{% set page = "" %}
+
+{# Custom tags before </head> #}
+{% block customHead %}
+{% endblock %}
+
+{# Custom tags before </body> #}
+{% block customJs %}  
+{% endblock %}
+
+{# Main content #}
+{% block content %}
+
+<main class="service">
+
+  <section class="hero-m core">
+    <div class="containers">
+      <h1 class="ttl-primary-s wave"><span>ハ</span><span>ー</span><span>ド</span><span>ウ</span><span>ェ</span><span>ア</span><span>・</span><span>ソ</span><span>フ</span><span>ト</span><span>ウ</span><span>ェ</span><span>ア</span><span>調</span><span>達</span><small>（PCサービス）</small></h1>
+      <div class="ttl-catch" data-aos="fade" data-aos-delay="600">最適なPCおよび周辺機器を利用期間にあわせて月額費用でご提供します。</div>
+      <a href="/catalog/" class="more bg-o dl"><span>サービス資料ダウンロード</span></a>
+    </div>
+  </section>
+
+  <!-- <section class="alternate cube">
+    <div class="containers">
+      <h2 class="ttl-secondary">PC運用管理サービスのノウハウを活用し、<br>貴社に最適な機器をご提供いたします。</h2>
+      <ul class="group">
+        <li class="flex aiC">
+          <figure class="group__img" data-aos="fade-right"><img src="/assets/img/solution/service/img-alternate01.webp" alt="ハードウェア・ソフトウェアを3・4年コースで提供"></figure>
+          <summary class="group__box">
+            <div class="group__box--ttl">ハードウェア・ソフトウェアを3・4年コースで提供</div>
+            <div class="group__box--txt">
+              <ul>
+                <li>お客様に最適なハードウェアおよび付帯作業をメニュー化して、3年・4年コースでご提供いたします。</li>
+                <li>お客様保有のソフトウェアライセンスのご利用も可能です。</li>
+              </ul>
+            </div>
+          </summary>
+        </li>
+        <li class="flex aiC sp-reverse">
+          <summary class="group__box">
+            <div class="group__box--ttl">マルチベンダー対応の調達が可能</div>
+            <div class="group__box--txt">
+              <ul>
+                <li>独自の調達スキームで特定ベンダーの製品に縛られず、お客様にとってコスト優位なPCをご提案いたします。</li>
+                <li>お客様のニーズに合わせて、機器仕様や保守条件などを評価し、選定いたします。</li>
+              </ul>
+            </div>
+          </summary>
+          <figure class="group__img" data-aos="fade-left"><img src="/assets/img/solution/service/img-alternate02.webp" alt="マルチベンダー対応の調達が可能"></figure>
+        </li>
+        <li class="flex aiC">
+          <figure class="group__img" data-aos="fade-right"><img src="/assets/img/solution/service/img-alternate03.webp" alt="全国拠点での保守・サポートが可能"></figure>
+          <summary class="group__box">
+            <div class="group__box--ttl">全国拠点での保守・サポートが可能</div>
+            <div class="group__box--txt">
+              <ul>
+                <li>お客様の拠点が全国にある場合でも、均一で質の高い保守・サポートをご提供いたします。</li>
+                <li>機器の不調ないし故障の場合、オンサイト修理も対応いたします。</li>
+                <li>PC利用終了時はデータ消去ツールをご提供いたします。</li>
+                <li>ハードウェアの引き取り対応も可能です。</li>
+              </ul>
+            </div>
+          </summary>
+        </li>
+      </ul>
+    </div>
+  </section> -->
+
+  <section class="forte">
+    <div class="containers">
+      <h2 class="ttl-secondary">サービスの特長</h2>
+      <div class="lead">数多くの企業への支援実績に基づくノウハウを活用し、<br class="pc-only">貴社に最適なハードウェア・ソフトウェアをご提供いたします。</div>
+      <ul class="flex gap30 card">
+        <li class="card__wrap fadein">
+          <h3 class="card__wrap--ttl core">3・4年のサービスで提供</h3>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/img-forte01.webp" alt="3・4年のサービスで提供"></figure>
+            <div class="card__box--txt">お客様の業務に最適なハードウェアとソフトウェアを3年または4年のコースで提供します。お持ちのソフトウェアライセンスもそのまま活用可能です。</div>
+          </summary>
+        </li>
+        <li class="card__wrap fadein">
+          <h3 class="card__wrap--ttl core">複数メーカーから<br class="pc-only">最適なPCを提案</h3>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/img-forte02.webp" alt="複数メーカーから最適なPCを提案"></figure>
+            <div class="card__box--txt">特定メーカーに縛られず、仕様や保守条件等を比較し、お客様のニーズに応じた最適な機種を選定いたします。</div>
+          </summary>
+        </li>
+        <li class="card__wrap fadein">
+          <h3 class="card__wrap--ttl core">全国拠点での<br class="pc-only">保守・サポートが可能</h3>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/img-forte03.webp" alt="全国拠点での保守・サポートが可能"></figure>
+            <div class="card__box--txt">パソコン故障時は修理対応が可能です。PC利用終了後のデータ削除やハードウェアの引き取りもサポートします。</div>
+          </summary>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  {% include 'partial/maker.njk' %}
+
+  <section class="material bg-DB">
+    <div class="containers">
+      <div class="flex item">
+        <figure class="item__img" data-aos="flip-left"><img src="/assets/img/common/img02.webp" alt="Wave PC Mateサービス資料"></figure>
+        <summary class="item__box">
+          <div class="item__box--txt">Wave PC Metaのサービス概要、解決できる課題、<br>メリット・効果などがわかる！</div>
+          <div class="item__box--ttl">Wave PC Mateサービス資料</div>
+          <a href="/catalog/" class="more bg-o dl"><span>資料ダウンロードはこちら</span></a>
+        </summary>
+      </div>
+    </div>
+  </section>
+
+  <section class="meritSub">
+    <div class="containers">
+      <h2 class="ttl-secondary">導入メリット</h2>
+      <div class="lead">月額サービス料金のみでPCを調達できるため、<br class="pc-only">コスト削減や運用負荷軽減など多くのメリットがあります。</div>
+      <ul class="flex">
+        <li class="card fadein">
+          <h3 class="card__sub">メリット1</h3>
+          <div class="card__ttl">調達コストの削減</div>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/icon-merit01.svg" alt="コスト削減・ファイナンスに"></figure>
+            <div class="card__box--txt">PCを月額費用で調達できるため、初期費用を抑えながら、キャッシュフローの安定化につながります。</div>
+          </summary>
+        </li>
+        <li class="card fadein">
+          <h3 class="card__sub">メリット2</h3>
+          <div class="card__ttl">調達に係る工数の削減</div>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/icon-merit02.svg" alt="調達に係る工数の削減"></figure>
+            <div class="card__box--txt">PCの複雑なスペック選定に悩むことなく、最新のトレンドを踏まえた最適な機種をご提案します。また、マルチベンダー対応により、信頼性の高いメーカーを柔軟に選定できます。</div>
+          </summary>
+        </li>
+        <li class="card fadein">
+          <h3 class="card__sub">メリット3</h3>
+          <div class="card__ttl">利用終了後のPCは再資源化</div>
+          <summary class="card__box">
+            <figure class="card__box--img"><img src="/assets/img/common/icon-merit03.svg" alt="利用終了後のPCは再資源化"></figure>
+            <div class="card__box--txt">利用終了後のPCはリユースを通じて持続可能な社会の実現に貢献します。データは適切に消去し、必要に応じてデータ消去ツール（オプション）も提供可能です。</div>
+          </summary>
+        </li>
+      </ul>
+      <a href="/merit/" class="more">全ての導入効果・メリットを見る</a>
+    </div>
+  </section>
+
+  <section class="caseConts bg-LB">
+    <div class="containers">
+      <h2 class="ttl-secondary">Wave PC Mateの導入事例</h2>
+      <div class="flex">
+        <div class="wrap fadein">
+          <ul class="flex fS group">
+            <li class="cat">サービス</li>
+            <li class="cat">60拠点</li>
+            <li class="cat">2,300台</li>
+          </ul>
+          <a href="/case/single/" class="flex card">
+            <figure class="card__img"><img src="/assets/img/common/img-caseConts01.webp" alt=""></figure>
+            <summary class="card__box">
+              <div class="card__box--ttl">事例タイトルが入ります。事例タイトルが入ります。事例タイトルが入ります。</div>
+              <div class="card__box--company">●●株式会社</div>
+            </summary>
+          </a>
+        </div>
+        <div class="wrap fadein">
+          <ul class="flex fS group">
+            <li class="cat">サービス</li>
+            <li class="cat">60拠点</li>
+            <li class="cat">2,300台</li>
+          </ul>
+          <a href="/case/single/" class="flex card">
+            <figure class="card__img"><img src="/assets/img/common/img-caseConts02.webp" alt=""></figure>
+            <summary class="card__box">
+              <div class="card__box--ttl">事例タイトルが入ります。事例タイトルが入ります。事例タイトルが入ります。</div>
+              <div class="card__box--company">●●株式会社</div>
+            </summary>
+          </a>
+        </div>
+      </div>
+      <a href="/case/" class="more">導入事例を見る</a>
+    </div>
+  </section>
+
+  <section class="supportConts">
+    <div class="containers">
+      <h2 class="ttl-secondary">お客様にお手間をかけることなく<br>スムーズな導入をサポートいたします。</h2>
+      <figure class="supportConts__img fadein">
+        <img src="/assets/img/common/img-flow.webp" alt="お客様にお手間をかけることなくスムーズな導入をサポートいたします。" class="pc-only">
+        <img src="/assets/img/common/img-flow-sp.webp" alt="お客様にお手間をかけることなくスムーズな導入をサポートいたします。" class="sp-only">
+      </figure>
+      <div class="lead">まず、<span class="marker">お客様システムへの適合性診断と、効果的に導入いただくための<br class="pc-only">コンサルティングを無料で実施</span>させていただきます。お気軽にお問合せ下さい。</div>
+      <a href="/contact/" class="more bg-o mail"><span>お問合せ・お見積りはこちら（無料）</span></a>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="containers">
+      <h2 class="ttl-secondary">よくあるご質問</h2>
+      <div class="lead">お客様からよくいただくご質問にお答えいたします。<br>この他にご質問がある⽅は、<a href="/contact/">お問い合わせフォーム</a>よりお気軽にご相談ください。</div>
+      <dl>
+        <dt class="question"><h2 class="question__ttl">PCのリプレイスを考えていますが、自社に最適なメーカー・機種、調達手段がわかりません。</h2></dt>
+        <dd class="answer">PCリプレイスでお困りの際にお役立ていただける資料をご用意しております。詳しくは<a href="/whitepaper/pc_replacement_and_procurement/">お役立ち資料ダウンロードページ</a>をご覧ください。<br>併せて<a href="/contact/">お問い合わせフォーム</a>からもお気軽にご相談ください。ヒアリングシート等を用いてお客様に最適なPCをご提案いたします。</dd>
+      </dl>
+  
+      <dl>
+        <dt class="question"><h2 class="question__ttl">取り扱いメーカー以外のPCやデバイスは提供可能ですか。</h2></dt>
+        <dd class="answer">ご相談可能です。ぜひ<a href="/contact/">お問い合わせフォーム</a>からご相談ください。</dd>
+      </dl>
+  
+      <dl>
+        <dt class="question"><h2 class="question__ttl">現在使用している購入済のPCはサポートはできますか。</h2></dt>
+        <dd class="answer">既存PCのサポートも可能です。詳しくは<a href="/solution/support/">サポートサービス</a>をご覧ください。</dd>
+      </dl>
+  
+      <dl>
+        <dt class="question"><h2 class="question__ttl">Wave PC Mateを利用する前に、現在使用しているPCの廃棄またはリユースを依頼できますか。</h2></dt>
+        <dd class="answer">可能です。<br>廃棄・リユースの際、事前にデータ消去の必要があればデータ消去ツールのご提供も可能です。<br>詳しくは<a href="/contact/">お問い合わせフォーム</a>からご相談ください。</dd>
+      </dl>
+  
+    </div>
+  </section>
+
+  <section class="serviceConts bg-B">
+    <div class="containers">
+      <h2 class="ttl-secondary">Wave PC Mateのサービス内容</h2>
+      <div class="flex">
+        <a href="/solution/service/" class="card fadein">
+          <figure class="card__img"><img src="/assets/img/common/img-serviceConts01.webp" alt="PCサービス"></figure>
+          <summary class="card__box">
+            <div class="card__box--ttl"><span>PCサービス</span></div>
+            <div class="card__box--txt">最適なPCおよび周辺機器を利用期間にあわせて月額費用でご提供します。</div>
+          </summary>
+        </a>
+        <a href="/solution/setup/" class="card fadein">
+          <figure class="card__img"><img src="/assets/img/common/img-serviceConts02.webp" alt="セットアップ / デリバリサービス"></figure>
+          <summary class="card__box">
+            <div class="card__box--ttl"><span>セットアップ / デリバリサービス</span></div>
+            <div class="card__box--txt">お客様固有の環境にセットアップした上でお届けいたします。</div>
+          </summary>
+        </a>
+        <a href="/solution/support/" class="card fadein">
+          <figure class="card__img"><img src="/assets/img/common/img-serviceConts03.webp" alt="サポートサービス"></figure>
+          <summary class="card__box">
+            <div class="card__box--ttl"><span>サポートサービス</span></div>
+            <div class="card__box--txt">ヘルプデスク、セキュリティ対策、資産管理などトータルでサポートいたします。</div>
+          </summary>
+        </a>
+      </div>
+      <a href="/solution/" class="more">ソリューションMAPを見る</a>
+    </div>
+  </section>
+
+  <section class="infoConts">
+    <div class="containers-full">
+      <div class="flex">
+        <a href="/catalog/" class="item" data-aos="fade-right" data-aos-delay="100">
+          <div class="item__box left">
+            <figure class="item__box--img"><img src="/assets/img/common/icon-dl.webp" alt="サービス資料ダウンロード"></figure>
+            <div class="item__box--txt"><span>サービス資料ダウンロード</span></div>
+          </div>
+        </a>
+        <a href="/contact/" class="item" data-aos="fade-left" data-aos-delay="100">
+          <div class="item__box right">
+            <figure class="item__box--img"><img src="/assets/img/common/icon-mail.webp" alt="ご相談・お見積り"></figure>
+            <div class="item__box--txt"><span>ご相談・お見積り</span></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="breadcrumb">
+    <div class="containers">
+      <ul class="flex fS">
+        <li><a href="/">トップ</a></li>
+        <li>PCサービス</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+{% endblock %}

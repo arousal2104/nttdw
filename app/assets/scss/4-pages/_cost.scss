@@ -1,0 +1,18 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  cost
+  ----------------
+*/
+
+.cost {
+
+  .bundle {
+    &__img {
+      @media #{vars.$sp} {
+        width: 700px;
+      }
+    }
+  }
+  
+}

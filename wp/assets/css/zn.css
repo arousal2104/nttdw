@@ -1,0 +1,35 @@
+@charset "UTF-8";
+
+.zn__subsingle {
+  margin-bottom: 80px;
+}
+.zn__subsingle h1 {
+  height: auto !important;
+}
+.zn__subsingle .pict--area {
+  margin-bottom: 40px;
+  text-align: center;
+}
+.zn__subsingle .pict--area img {
+  max-width: 540px;
+}
+.zn__subsingle dl {
+  background-color: rgba(7, 15, 38, .78);
+  border: 1px solid #6785c1;
+  border-radius: 20px;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 0 auto 40px;
+  padding: 20px;
+  max-width: 540px;
+}
+.zn__subsingle dl dt {
+  width: 35%;
+  border-bottom: 1px solid #6785c1;
+}
+.zn__subsingle dl dd {
+  width: 65%;
+  border-bottom: 1px dotted #fff;
+}

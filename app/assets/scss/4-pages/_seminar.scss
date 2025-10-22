@@ -1,0 +1,153 @@
+@use "../1-tools/vars";
+/*
+  ----------------
+  seminar
+  ----------------
+*/
+
+.seminar {
+  .hero-m {
+    background: url("../img/seminar/bg-hero.webp") 50% / cover no-repeat;
+  }
+
+  .group {
+    margin-bottom: 70px;
+
+    li {
+      position: relative;
+      padding: 40px 0;
+      border-top: 1px solid #CCCCCC;
+      @media #{vars.$sp} {
+        padding: 60px 0;
+      }
+
+      &:last-child {
+        border-bottom: 1px solid #CCCCCC;
+      }
+      // 受付終了
+      .cut-off {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 74px;
+        height: 36px;
+        font-size: 20px;
+        font-weight: bold;
+        color: red;
+        background-color:rgba(255,255,255,0.8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 2px;
+        @media #{vars.$sp} {
+          font-size: 16px;
+        }
+      }
+
+      .cut-off-box {
+        width: 49.22%;
+      }
+
+    }
+    &__img {
+      width: 39.273%;
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+    &__box {
+      width: 58%;
+      @media #{vars.$sp} {
+        width: 100%;
+      }
+      &--had {
+        color: #6785C1;
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        @media #{vars.$sp} {
+          font-size: 18px;
+        }
+        span {
+          padding-bottom: 5px;
+          border-bottom: 1px solid #6785C1;
+        }
+      }
+      &--ttl {
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 8px;
+        line-height: 36px;
+        @media #{vars.$sp} {
+          font-size: 16px;
+          margin-bottom: 15px;
+        }
+      }
+      &--txt {
+        color: #333333;
+        line-height: 28px;
+        &:not(:last-child) {
+          margin-bottom: 24px;
+          @media #{vars.$sp} {
+            margin-bottom: 15px;
+          }
+        }
+        ul {
+          padding-left: 1.5em;
+          li {
+            list-style: disc;
+            &:not(:last-child) {
+              margin-bottom: 30px;
+              @media #{vars.$sp} {
+                margin-bottom: 15px;
+              }
+            }
+          }
+        }
+      }
+      &--date { 
+        position: relative;
+        font-size: 16px;
+        font-weight: bold;
+        padding-left: 32px;
+        margin: 0 26px 26px 0;
+
+        @media #{vars.$sp} {
+          margin-bottom: 8px;
+        }
+        
+        &::before { 
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+          width: 20px;
+          height: 20px;
+          background: url("../img/seminar/icon-calendar.svg") no-repeat top left / 100% auto;
+        }
+      }
+      &--time {
+        position: relative;
+        font-size: 16px;
+        font-weight: bold;
+        padding-left: 32px;
+        margin: 0 26px 26px 0;
+        
+        &::before { 
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          left: 0;
+          margin: auto;
+          width: 20px;
+          height: 20px;
+          background: url("../img/seminar/icon-time.svg") no-repeat top left / 100% auto;
+        }
+      }
+    }
+  }
+}

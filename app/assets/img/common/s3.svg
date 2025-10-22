@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="92.326" viewBox="0 0 88 92.326">
+  <g id="グループ_21" data-name="グループ 21" transform="translate(-390 -206)">
+    <g id="グループ_12" data-name="グループ 12" transform="translate(33 -35)">
+      <circle id="楕円形_2" data-name="楕円形 2" cx="44" cy="44" r="44" transform="translate(357 241)" fill="#fff"/>
+      <g id="グループ_24" data-name="グループ 24" transform="translate(-697.141 -129.831)">
+        <path id="パス_746" data-name="パス 746" d="M620.109,407.135a7.555,7.555,0,0,0-7.547,7.547v13.875a24.819,24.819,0,0,0,15.094,0V414.682a7.556,7.556,0,0,0-7.547-7.547m0-5.717a13.264,13.264,0,0,1,13.264,13.264v15.272c0,7.326-26.527,7.326-26.527,0V414.682A13.264,13.264,0,0,1,620.109,401.418Z" transform="translate(477.883 -13.17)" fill="#0f2437"/>
+        <path id="パス_747" data-name="パス 747" d="M605.157,428.416l3.656,2.095,3.579-2.095V436h-7.234Z" transform="translate(478.767 -27.306)" fill="#fff"/>
+        <circle id="楕円形_76" data-name="楕円形 76" cx="2.858" cy="2.858" r="2.858" transform="translate(1084.74 398.817)" fill="#0f2437"/>
+        <rect id="長方形_3499" data-name="長方形 3499" width="36.205" height="29.536" rx="6" transform="translate(1080.038 408.345)" fill="#0f2437"/>
+        <g id="グループ_2504" data-name="グループ 2504" transform="translate(1093.972 417.991)">
+          <circle id="楕円形_75" data-name="楕円形 75" cx="3.617" cy="3.617" r="3.617" transform="translate(0.362 0)" fill="#fff"/>
+          <path id="パス_745" data-name="パス 745" d="M.844,15.839l3.979-4.78L8.8,15.839Z" transform="translate(-0.844 -5.791)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+    <path id="多角形_2" data-name="多角形 2" d="M5.5,0,11,9H0Z" transform="translate(463.747 292.335) rotate(147)" fill="#fff"/>
+  </g>
+</svg>

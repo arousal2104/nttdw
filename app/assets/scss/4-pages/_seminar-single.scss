@@ -1,0 +1,248 @@
+@use "../1-tools/vars";
+.seminar-single {
+
+  .article {
+    &__img {
+      width: 100%;
+      margin-bottom: 90px;
+      @media #{vars.$sp} {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+
+    .single__lead {
+      +* {
+        margin-bottom: 90px;
+
+        @media #{vars.$sp} {
+          width: 100%;
+          margin-bottom: 60px;
+        }
+      }
+    }
+  }
+
+  &__list {
+
+    margin-bottom: 58px;
+    display: flex;
+    justify-content: center;
+
+    ul {
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: flex-start;
+      margin: auto;
+
+      @media #{vars.$sp} {
+        padding-top: 40px;
+        width: 100%;
+      }
+    }
+
+    li {
+      position: relative;
+      padding-left: 30px;
+      line-height: 1;
+      margin-bottom: 20px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 16px;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        margin: auto;
+        background: url("../img/seminar/icon-checkbox.svg") 100% / contain no-repeat;
+
+      }
+    }
+  }
+
+  &__detail {
+    margin: 0 auto 92px;
+  }
+
+  &__text {
+    width: 86%;
+    margin: 0 auto 70px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 35px;
+    letter-spacing: 0.2em;
+
+    @media #{vars.$sp} {
+      width: 92%;
+      font-size: 16px;
+      margin-bottom: 15px;
+      line-height: 30px;
+    }
+  }
+
+  &__box { 
+    border: 1px solid #6785C1;
+    padding: 40px 68px;
+
+    @media #{vars.$sp} {
+      padding: 8%;
+    }
+
+    h4 {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      color: #000;
+      display: inline-block;
+      width: 100%;
+      padding-bottom: 36px;
+      border-bottom: 1px solid #6785C1;
+      margin-bottom: 40px;
+
+      @media #{vars.$sp} {
+        font-size: 20px;
+        padding-bottom: 18px;
+        margin-bottom: 20px;
+      }
+
+    }
+    dl {
+      margin-bottom: 40px;
+    }
+
+    dt {
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      letter-spacing: 0.2em;
+
+      @media #{vars.$sp} {
+        font-size: 16px;
+      }
+    }
+
+    dd {
+      font-size: 16px;
+      line-height: 28px;
+      letter-spacing: 0.2em;
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+
+      &::before {
+        content: "・";
+        position: absolute;
+        left: 0;
+      }
+
+      @media #{vars.$sp} {
+        font-size: 13px;
+        line-height: 21px;
+      }
+    }
+  }
+
+  &__outline-ttl {
+    margin-bottom: 0;
+  }
+
+  &__outline {
+    margin-bottom: 120px;
+
+    dl {
+      width: 100%;
+      padding: 24px 75px;
+      border-bottom: 1px solid #DDDDDD;
+
+      >*  {
+        font-size: 16px;
+      }
+
+      &:first-of-type {
+        line-height: 1.7;
+      }
+
+      @media #{vars.$sp} {
+        padding: 8% 4%;
+      }
+    }
+
+    dt {
+      font-weight: bold;
+      width: 29%;
+    }
+
+    dd {
+      width: 71%;
+    }
+  }
+
+  .speaker-profile {
+    width: 100%;
+    background-color: #F8F8F8;
+    padding: 30px;
+
+    @media #{vars.$sp} {
+      padding: 8% 4%;
+    }
+
+    &__img {
+      width: 144px;
+      height: 144px;
+      margin-right: 30px;
+
+      @media #{vars.$sp} {
+        margin: 0 auto 30px;
+      }
+    }
+
+    &__detail {
+      width: 80.4%;
+      >* {
+        display: block;
+        font-style: normal;
+      }
+
+      span {
+        font-size: 14px;        
+        font-weight: bold;
+        line-height: 1;
+
+        &:nth-of-type(1) {
+          margin-bottom: 6px;
+        }
+        &:nth-of-type(2) {
+          margin-bottom: 12px;
+        }
+      }
+
+      em {
+        font-size: 16px;
+        margin-bottom: 20px;
+        line-height: 1;
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 24px;
+        font-weight: normal;
+        color: #3B4043;
+      }
+    }
+  }
+
+  .form__ttl {
+    margin: 0 calc(50% - 50vw);
+    width: 100vw;
+    padding: 64px 0 127px;
+    font-size: 26px;
+    letter-spacing: 0.01em;
+  }
+
+  .form__table {
+    margin-top: -90px;
+  }
+}
